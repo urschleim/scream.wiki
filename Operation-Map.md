@@ -1,3 +1,8 @@
 # load
 
-Implemented in 'instace-init.s'. Maps to `SchemeEvaluator2#load`.
+Implemented in 'instance-init.s'. Maps to `SchemeEvaluator2#load`.
+
+# %error-id
+
+
+# %error-object
