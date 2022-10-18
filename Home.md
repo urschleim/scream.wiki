@@ -5,3 +5,5 @@
 * [Continuations w/o Loom](https://blog.marcinchwedczuk.pl/continuations-in-java)
 * [Spec r7rs](https://github.com/johnwcowan/r7rs-spec/blob/errata/spec/r7rs.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
+
+* [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/)
