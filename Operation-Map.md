@@ -1,8 +1,10 @@
 # describe-object
 Procedure in SchemeObject.java
 
-# load
+# evaluate
+Procedure in Environment.java
 
+# load
 Implemented in 'instance-init.s'. Maps to `SchemeEvaluator2#load`.
 
 # make-object
