@@ -22,3 +22,6 @@ Procedure in SchemeObject.java
 Syntax in SchemeObject.java
 
 # %error-object
+
+# / (divide)
+Procedure in Number.java
