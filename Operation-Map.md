@@ -4,6 +4,9 @@ Procedure in SchemeObject.java
 # evaluate
 Procedure in Environment.java
 
+# if
+Syntax in Syntax.java
+
 # load
 Implemented in 'instance-init.s'. Maps to `SchemeEvaluator2#load`.
 
