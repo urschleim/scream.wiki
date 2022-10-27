@@ -1,6 +1,6 @@
 
 # Resources
-* Graal : final goal
+* [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
 * [Loom - JDK continuations](https://wiki.openjdk.java.net/display/loom/Main)
 * https://github.com/openjdk/jdk/pull/8166
 * [Continuations w/o Loom](https://blog.marcinchwedczuk.pl/continuations-in-java)
