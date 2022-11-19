@@ -8,3 +8,4 @@
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
 
 * [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/)
+* [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/)
