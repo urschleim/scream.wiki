@@ -9,3 +9,4 @@
 
 * [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/)
 * [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/)
+* [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme)
