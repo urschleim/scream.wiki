@@ -3,7 +3,11 @@
 ### 6.13.1 Ports
 
 #### (current-input-port)
-
+i-ports.s
+#### (current-output-port)
+i-ports.s
+#### (current-error-port)
+i-ports.s
 
 # describe-object
 Procedure in SchemeObject.java
