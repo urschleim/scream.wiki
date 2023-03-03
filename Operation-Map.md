@@ -1,3 +1,10 @@
+# r7rs
+## 6.13 Input and output
+### 6.13.1 Ports
+
+#### (current-input-port)
+
+
 # describe-object
 Procedure in SchemeObject.java
 
