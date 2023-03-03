@@ -9,7 +9,12 @@ i-ports.s
 #### (current-error-port)
 i-ports.s
 
-# describe-object
+# scream extensions
+
+#### (typePredicateGenerator _string-type-name_ _exact-match_)
+Is used to generate most of the type predicate procedures like vector?, char?, etc. in the system.
+
+#### (describe-object)
 Procedure in SchemeObject.java
 
 # evaluate
@@ -30,7 +35,9 @@ Procedure in SchemeObject.java
 # object?
 Procedure in SchemeObject.java
 
-# %%interpreter%%
+# scream::evaluator
+A reference to the evaluator instance that is mapped as a SchemeObject and references the ScreamEvaluator implementing the ScriptEngine base class.
+
 # %%errOut%%
 # %error-id
 
