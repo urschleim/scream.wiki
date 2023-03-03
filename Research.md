@@ -1,3 +1,7 @@
+# 3rd Party thoughts
+
+* JLine 3.22.0 : Useful in REPL?
+
 # Multiple values
 
 * Are not first class.
