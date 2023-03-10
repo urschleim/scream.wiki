@@ -1,6 +1,6 @@
 #### Closure
 
-A good definition can be found [here](https://www.cs.utexas.edu/ftp/garbage/cs345/schintro-v13/schintro_122.html#SEC150).
+A good definition can be found [here...](https://www.cs.utexas.edu/ftp/garbage/cs345/schintro-v13/schintro_122.html#SEC150)
 
 #### Continuation
 
