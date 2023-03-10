@@ -6,7 +6,7 @@ What is the formal definition of *closed*?
 
 The concept *Continuation* is described in r7rs * chapter *6.10 Control* features.  Access to continuations is an outstanding feature of the Scheme language.
 
-One starting point of *urschleim/scream* was to research options and possibilities for implementing continuations on a Java platform.  The final boost for the successful implementation came from [continuations in Java](x).
+One starting point of *urschleim/scream* was to research options and possibilities for implementing continuations on a Java platform.  The final boost for the successful implementation came from Marcin Chwedczuk and his blog entry [Continuations in Java](https://blog.marcinchwedczuk.pl/continuations-in-java).
 
 #### Disjoint type
 
