@@ -1,5 +1,10 @@
 # r7rs
 
+## 6.10 Control features
+
+#### (apply proc arg1 ... args)
+procedure.s
+
 ## 6.12 Environments and evaluation
 
 #### (scheme-report-environment)
