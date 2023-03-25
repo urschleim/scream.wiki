@@ -1,5 +1,10 @@
 # r7rs
 
+## 6.3 Booleans
+Fully supported.
+#### (boolean=?)
+boolean.s
+
 ## 6.10 Control features
 
 #### (apply proc arg1 ... args)
@@ -28,11 +33,16 @@ i-ports.s
 
 # scream extensions
 
+#### scream:type-bool
+Typename of boolean values.  Defined in boolean.s
+
 #### (typePredicateGenerator _string-type-name_ _exact-match_)
 Is used to generate most of the type predicate procedures like vector?, char?, etc. in the system.
 
 #### (describe-object)
 Procedure in SchemeObject.java
+
+-----
 
 # evaluate
 Procedure in Environment.java
