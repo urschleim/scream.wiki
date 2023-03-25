@@ -33,6 +33,9 @@ i-ports.s
 
 # scream extensions
 
+#### scream:eval
+Evaluates an expression in the current dynamic environment. Implemented in ScreamEvaluator.
+
 #### scream:type-bool
 Typename of boolean values.  Defined in boolean.s
 
