@@ -36,6 +36,10 @@ i-ports.s
 #### scream:eval
 Evaluates an expression in the current dynamic environment. Implemented in ScreamEvaluator.
 
+#### scream:evaluator
+Object reference to the current `SchemeEvaluator`.
+Defined and initialized in the SchemeEvaluator implementation.
+
 #### scream:type-bool
 Typename of boolean values.  Defined in boolean.s
 
