@@ -2,6 +2,17 @@
 
 * JLine 3.22.0 : Useful in REPL?
 
+# User interface
+
+Goal is to offer a simple-to-use UI. Elements are:
+
+## Scratch window
+A window that allows to edit source code and to pass elements of the source code to execution.  The window should keep the entered source code across invocations.  Note that this is not a REPL, since source code is only executed on an explicit trigger.
+
+## Console windows
+Console windows should be avail for the stdin/out/err streams.  All should be connected to the interpreter engine.  The consoles should support vt100 so to support more elaborate output scenarios like implementation of an editor.
+* It should be clarified which UI-toolkit to be used for the UI.
+
 # Multiple values
 
 * Are not first class.
