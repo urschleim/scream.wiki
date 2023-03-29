@@ -15,7 +15,7 @@ Console windows should be avail for the stdin/out/err streams.  All should be co
 
 # Multiple values
 
-Continuations are now part of the Scream implementation.  The missing piece are the remaining steps to support multiple return values.
+Continuations are now part of the Scream implementation.  The missing pieces are the remaining steps to support multiple return values.
 
 Currently this is not fully understood.  Below is a collection of resources:
 
