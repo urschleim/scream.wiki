@@ -23,3 +23,5 @@ Currently this is not fully understood.  Below is a collection of resources:
 * https://legacy.cs.indiana.edu/~dyb/pubs/mrvs.pdf
 * https://idiomdrottning.org/multiple-values
 * https://man.scheme.org/values.3scheme
+* https://www.gnu.org/software/guile/manual/html_node/Multiple-Values.html
+
