@@ -25,3 +25,6 @@ Currently this is not fully understood.  Below is a collection of resources:
 * https://man.scheme.org/values.3scheme
 * https://www.gnu.org/software/guile/manual/html_node/Multiple-Values.html
 
+# macros / define-syntax
+
+* [Simple examples](http://www.shido.info/lisp/scheme_syntax_e.html)
