@@ -28,3 +28,4 @@ Currently this is not fully understood.  Below is a collection of resources:
 # macros / define-syntax
 
 * [Simple examples](http://www.shido.info/lisp/scheme_syntax_e.html)
+* http://www.phyast.pitt.edu/~micheles/syntax-rules.pdf
