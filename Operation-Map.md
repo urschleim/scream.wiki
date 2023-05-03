@@ -1,5 +1,9 @@
 # r7rs
 
+## 4.2.9 Case-lambda
+Research:
+* [srfi-16](https://srfi.schemers.org/srfi-16/srfi-16.html)
+
 ## 6.3 Booleans
 Fully supported.
 #### (boolean=?)
