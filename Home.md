@@ -1,8 +1,6 @@
 
 # Resources
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
-* [Loom - JDK continuations](https://wiki.openjdk.java.net/display/loom/Main)
-* [Continuations w/o Loom](https://blog.marcinchwedczuk.pl/continuations-in-java) | [Repo](https://github.com/marcin-chwedczuk/reng)
 * [Spec r7rs](https://github.com/johnwcowan/r7rs-spec/blob/errata/spec/r7rs.pdf)
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
