@@ -4,6 +4,7 @@
 
 # Standards
 * [Standard definitions](https://standards.scheme.org/) has references to r7rs and errata.
+*  [Spec r7rs](https://github.com/johnwcowan/r7rs-spec/blob/errata/spec/r7rs.pdf)
 
 # Miscellanious
 * [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme)
