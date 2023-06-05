@@ -6,7 +6,6 @@
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
 
 * [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/)
-* [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme)
 * [vt100](https://github.com/agilhard-oss/agilhard-vt100-terminal-emulation-swing)
 
 * [swt example](https://git.eclipse.org/r/plugins/gitiles/platform/eclipse.platform.swt/+/6c0e3d76ce668620fd159ac504e2b5d9a48852be)
