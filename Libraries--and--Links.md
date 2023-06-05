@@ -5,3 +5,5 @@
 # Standards
 * [Standard definitions](https://standards.scheme.org/) has references to r7rs and errata.
 
+# Miscellanious
+[Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme)
