@@ -32,4 +32,4 @@ Currently this is not fully understood.  Below is a collection of resources:
 
 # Continuations
 
-* [Berlin.edu](https://www.cs.oberlin.edu/~bob/cs275/Class%20Notes/May/May%205/call-with-current-continuation.pdf)
+* [Oberlin College](https://www.cs.oberlin.edu/~bob/cs275/Class%20Notes/May/May%205/call-with-current-continuation.pdf) - Good examples
