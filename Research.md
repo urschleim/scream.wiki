@@ -29,3 +29,7 @@ Currently this is not fully understood.  Below is a collection of resources:
 
 * [Simple examples](http://www.shido.info/lisp/scheme_syntax_e.html)
 * http://www.phyast.pitt.edu/~micheles/syntax-rules.pdf
+
+# Continuations
+
+* [Berlin.edu](https://www.cs.oberlin.edu/~bob/cs275/Class%20Notes/May/May%205/call-with-current-continuation.pdf)
