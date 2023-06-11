@@ -54,10 +54,6 @@ The signature with the default stream is skipped since this is a textual stream.
 (close-port obv)
 ```
 
-
-
-```
-
 ## x
 ## y
 ## z
