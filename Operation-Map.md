@@ -46,7 +46,7 @@ Flush an output port.
 Write a bytevector to a binary stream.
 
 #### Notes
-The signature with the default stream is skipped since this is a textual stream.
+The signature using the default stream is skipped since the default stream is a textual stream.
 
 #### Example
 ```
