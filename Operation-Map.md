@@ -35,6 +35,10 @@
 (write-bytevector bytevector port start)
 (write-bytevector bytevector port start end)
 ```
+Write a bytevector to a binary stream.
+
+#### Notes
+The signature with the default stream is skipped since this is a textual stream.
 
 #### Example
 ```
