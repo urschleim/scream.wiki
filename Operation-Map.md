@@ -9,6 +9,14 @@
 ## d
 ## e
 ## f
+### flush-output-port
+| Spec | r7rs 6.13.3 p59 |
+| ------------- | ------------- |
+```
+(flush-output-port)
+(flush-output-port port)
+```
+Flush an output port.
 ## g
 ## h
 ## i
