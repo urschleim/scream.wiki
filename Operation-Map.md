@@ -26,6 +26,35 @@
 ## u
 ## v
 ## w
+### write-bytevector
+| Spec | r7rs 6.13.3 p59 |
+| ------------- | ------------- |
+```
+(write-bytevector bytevector) ; NOT supported
+(write-bytevector bytevector port)
+(write-bytevector bytevector port start)
+(write-bytevector bytevector port start end)
+```
+
+#### Example
+```
+(write-bytevector
+bv)
+
+
+(define bv #u8(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16))
+(define obv (open-output-bytevector))
+
+
+(get-output-bytevector obv)
+(close-port obv)
+(define obv 0)
+```
+
+
+
+```
+
 ## x
 ## y
 ## z
