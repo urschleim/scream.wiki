@@ -1,7 +1,8 @@
 # Reference
 
-|---|---|---|
-| g | y | x | 
+| Spec | r7rs chapter page |
+| ------------- | ------------- |
+
 ## a
 ## b
 ## c
