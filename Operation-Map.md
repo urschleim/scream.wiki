@@ -1,4 +1,4 @@
-# Reference
+# Symbol Reference
 
 | Spec | r7rs chapter page |
 | ------------- | ------------- |
