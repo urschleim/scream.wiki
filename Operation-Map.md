@@ -57,7 +57,7 @@ The signature using the default stream is skipped since the default stream is a 
     ; Write two bytes.
 (write-bytevector bv obv 10 12)
     ; Check what was written.
-(get-output-bytevector obv) => #u8(#x0a #x0b)
+(get-output-bytevector obv) ; => #u8(#x0a #x0b)
     ; Close in-memory-port.
 (close-port obv)
 ```
