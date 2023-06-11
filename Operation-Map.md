@@ -38,15 +38,15 @@
 
 #### Example
 ```
-; Make a bytevector.
+    ; Make a bytevector.
 (define bv #u8(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16))
-; Create the in-memory port to write. 
+    ; Create the in-memory port to write. 
 (define obv (open-output-bytevector))
-; Write two bytes.
+    ; Write two bytes.
 (write-bytevector bv obv 10 12)
-; Check what was written.
+    ; Check what was written.
 (get-output-bytevector obv) => #u8(#x0a #x0b)
-; Close in-memory-port.
+    ; Close in-memory-port.
 (close-port obv)
 ```
 
