@@ -5,7 +5,7 @@
 
 ## a
 ### apply
-| Spec | r7rs 6.10 50 |
+| Spec | r7rs 6.10 p50 |
 | ------------- | ------------- |
 | Implementation: | procedure.s |
 ```
