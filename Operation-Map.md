@@ -7,6 +7,10 @@
 ### apply
 | Spec | r7rs 6.10 50 |
 | ------------- | ------------- |
+| Implementation: | procedure.s |
+```
+(apply proc args1 ... args)
+```
 
 ## b
 ## c
