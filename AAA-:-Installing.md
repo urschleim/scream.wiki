@@ -99,18 +99,18 @@ If this file does not exist create it with the following content and place the a
 * Clone the scream git-repository. Enter:  
   `git clone git@github.com:urschleim/scream.git`  
 Expected is some progess information, no error message.  
-The clone-command created a directory `dev_smack`.
+The clone-command created a directory `scream`.
 
 ## Build it
 
-* Change in the console into the `dev_smack` directory.
+* Change in the console into the `scream` directory.
 * Execute the command  
 `mvn install`  
 Enjoy loads of progress messages.  Expect no error messages.
 
 ## Execute it
 
-* Stay in the `dev_smack` directory.
+* Stay in the `scream` directory.
 * The generated Java-classes are located in the directory `target`,  with a name like `scream-7.<version>.jar`. 
 * Execute the following command using the scream-7.* name from above:
   `java -jar target/scream-7...jar`  
