@@ -23,7 +23,7 @@ An execution of mvn created a directory .m2 in your home directory.
 * Change into that `.m2` directory.
 * Search for a file 'settings.xml'
 
-This file is required to configure the download permissions for scream.  These consist of your GitHub account name and a GitHub personal access token (PAT).
+This file is required to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT).
 
 The account name should be no problem.
 
