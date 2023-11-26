@@ -40,7 +40,9 @@ A page shows, offering a combo box 'Create new token' in the top line.
 * In the following page
   * Add a note, configure the token expiration.
   * Select the scope **read:packages**.
+  * Finally press the 'Generate token' button at the bottom of the page.
 
+* In the following page the new token is shown.  **Note: The token is shown only one time!**. Copy the token.
 
 
 
