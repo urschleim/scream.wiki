@@ -9,7 +9,7 @@
 * Open a console on your OS.
 * Check the Java installation.  Enter:  
   `java --version`  
-This should print a banner that documents Java's version.
+This should print a banner that documents Java's version, no error message.
 * Check the Maven installation. Enter:  
   `mvn --version`. 
 Again this should display a version banner, no error message.
