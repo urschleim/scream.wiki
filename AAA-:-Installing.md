@@ -32,9 +32,12 @@ The PAT can be generated with the following steps:
 * Select 'Settings' (near the bottom of the long list).  This opens your personal account page that also shows your account name in the headline.
 * Select 'Developer Settings' (again near the bottom).
 * In the next page select 'Personal access tokens' -> 'Tokens (classic)'  
-A page shows, offering a button 'Create new token' in the top line.
+A page shows, offering a combo box 'Create new token' in the top line.
 
-* Click the button.
+* In the combo box select 'Generate new token (classic)'.
+* In the following page
+  * Add a note, configure the token expiration.
+  * Select the scope **read:packages**.
 
 
 
