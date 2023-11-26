@@ -48,6 +48,18 @@ This file allows to configure the download permissions for scream's dependencies
 
 A username looks like 'peteparker', a PAT looks like 'ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI'
 
+If the file `.m2/settings.xml` does already exist add or extend the `servers`element and replace the username and password ith the acount name and PAT from the above:
+
+```
+  <servers>
+    <server>
+      <id>github</id>
+      <username>peteparker</username>
+      <password>ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI</password>
+    </server>
+  </servers>
+```
+
 If this file does not exist create it with the following content and place the account name and PAT in this file:
 
 ```
