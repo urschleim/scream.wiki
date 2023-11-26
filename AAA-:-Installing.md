@@ -62,7 +62,7 @@ If the file `.m2/settings.xml` does already exist add or extend the `servers`ele
   </servers>
 ```
 
-If this file does not exist create it with the following content and place the account name and PAT in this file:
+If this file does not exist, create it with the following content and place the account name and PAT in this file:
 
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
