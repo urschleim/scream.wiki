@@ -21,8 +21,31 @@ A version banner, no error message.
 
 An execution of mvn created a directory .m2 in your home directory.
 * Change into that `.m2` directory.
+* Search for a file 'settings.xml'
 
-Check if a file ...
+If this file does not exist create it with the following content:
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                          https://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <localRepository />
+  <interactiveMode />
+  <offline />
+  <pluginGroups />
+
+  <servers>
+    <server>
+      <id>github</id>
+      <username>michab66</username>
+      <password>PAT_ezEOszGMWscJhIhYGP98xEX5yoq7uP2YMMq8</password>
+    </server>
+  </servers>
+
+  <mirrors />
+  <proxies />
+  <profiles />
+  <activeProfiles />
+</settings>
+```
 
 # Build
 
