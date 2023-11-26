@@ -85,7 +85,9 @@ If this file does not exist create it with the following content and place the a
 </settings>
 ```
 
-# Build
+# Perform the build
+
+## Preparation
 
 * Open a console on your OS.
 * Create a working directory at a convenient position.
@@ -97,5 +99,16 @@ If this file does not exist create it with the following content and place the a
 Expected is some progess information, no error message.  
 The clone-command created a directory `dev_smack`.
 
+## Build it
 
-* 
+* Change in the console into the `dev_smack` directory.
+* Execute the command  
+`mvn install`  
+Enjoy loads of progress messages.  Expect no error messages.
+
+## Execute it
+
+* Stay in the `dev_smack` directory.
+* The generated Java-classes are located in the directory `target`,  with a name like `scream-7.<version>.jar`. 
+* Execute the command  
+  `java -jar target/scream-7...jar 
