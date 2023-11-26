@@ -1,3 +1,5 @@
+The following describes how to install and execute *scream*.  This includes the setup of the necessary development environment.
+
 # Preconditions
 
 * Install Java. v17 or better will work. [Coretto 17](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html).
