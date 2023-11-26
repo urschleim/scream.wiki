@@ -29,7 +29,7 @@ This file is required to configure the download permissions for scream's depende
 
 A PAT needs to be generated, the account name is also shown in this process.
 
-The PAT can be generated with the following steps:
+The PAT can be generated in the following steps:
 * On the main GitHub page, select your avatar (the icon representing yout identity) at top right of the page.
 * Select 'Settings' (near the bottom of the long list).  This opens your personal account page that also shows your account name in the headline.
 * Select 'Developer Settings' (again near the bottom).
