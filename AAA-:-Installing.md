@@ -7,17 +7,20 @@
 # Validate
 
 * Open a console on your OS.
-* Check the Java installation.  Enter:
-  `java --version`
+* Check the Java installation.  Enter:  
+  `java --version`  
 This should print a banner that documents Java's version.
-* Check the Maven installation. Enter:
-  `mvn --version`
+* Check the Maven installation. Enter:  
+  `mvn --version`. 
 Again this should display a version banner, no error message.
+* Check the git installation.  Enter:
+  `git --version`  
+A version banner, no error message.
 
 # Build
 
 * Open a console on your OS.
 * Create a working directory at a convenient position.
 * Switch into that dir.
-* Clone the scream git-repository 
-`git clone git@github.com:urschleim/scream.git`
+* Clone the scream git-repository. Enter:  
+  `git clone git@github.com:urschleim/scream.git`
