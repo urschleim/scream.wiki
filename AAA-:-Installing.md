@@ -25,12 +25,20 @@ An execution of mvn created a directory .m2 in your home directory.
 
 This file is required to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT).
 
-The account name should be no problem.
+The PAT needs to be generated, the account name is also shown in this process.
 
 The PAT can be generated with the following steps:
 * On the main GitHub page, select your avatar (the icon representing yout identity) at top right of the page.
-* Select 'Settings' (near the bottom of the long list).  This opens your personal account page (that also shows your user identity in the headline.
+* Select 'Settings' (near the bottom of the long list).  This opens your personal account page that also shows your account name in the headline.
 * Select 'Developer Settings' (again near the bottom).
+* In the next page select 'Personal access tokens' -> 'Tokens (classic)'  
+A page shows, offering a button 'Create new token' in the top line.
+
+* Click the button.
+
+
+
+
 
 
 
