@@ -1,4 +1,10 @@
 
+# What is *scream*?
+
+* A Scheme language interpreter.
+* Fully based on continuations.
+* Implemented in Java.
+
 # Resources
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
