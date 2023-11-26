@@ -6,6 +6,8 @@
 * Implemented in Java.
 * A test bed for various experiments and programming techniques.
 
+To get going [install *scream*](AAA : Installation).
+
 # Resources
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
