@@ -4,10 +4,20 @@
 * Install Maven. [Maven 3.9.5](https://maven.apache.org/download.cgi). Use for example the .zip download.
 * Install Git.
 
+# Validate
+
+* Open a console on your OS.
+* Check the Java installation.  Enter:
+  `java --version`
+This should print a banner that documents Java's version.
+* Check the Maven installation. Enter:
+  `mvn --version`
+Again this should display a version banner, no error message.
+
 # Build
 
 * Open a console on your OS.
 * Create a working directory at a convenient position.
 * Switch into that dir.
 * Clone the scream git-repository 
-`git clone `
+`git clone git@github.com:urschleim/scream.git`
