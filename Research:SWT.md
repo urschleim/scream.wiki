@@ -14,10 +14,25 @@ Levelled approach.
 
 ## Level 1 -- Hello scream
 
-* Based on swt, create a simple stand-alone application that offers only a single window that represents a (REPL-) console.  That is, it is possinle to enter Scheme-expressions that are executed and whose results are printed in the console.  The coupling beteen the console and the scream kernel is based on the interface offered by 
+Based on swt, create a simple stand-alone application that offers only a single window that represents a (REPL-) console.  That is, it is possinle to enter Scheme-expressions that are executed and whose results are printed in the console.  The coupling beteen the console and the scream kernel is based on the interface offered by `de.michab.scream.SchemeEvaluator`.
 
+## Level 2 -- Extend
 
+Add functionality like a persistent history between runs.
 
+## Level 3 -- More
+
+* Split UI in composition window, output window, error out, standard out.
+
+## Level 4 -- get on par with the Swing implementation
+
+* Remove Swing stuff
+
+## Level 5 -- continue evolving SWT
+
+* SWT is now base for the UI and is part of normal feature flow.
+
+# Resources
 
 * [swt example](https://git.eclipse.org/r/plugins/gitiles/platform/eclipse.platform.swt/+/6c0e3d76ce668620fd159ac504e2b5d9a48852be)
   * http://www.java2s.com/Code/Java/SWT-JFace-Eclipse/SWTTextEditorDemo.htm
