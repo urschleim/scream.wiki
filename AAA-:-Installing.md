@@ -17,10 +17,24 @@ Again this should display a version banner, no error message.
   `git --version`  
 A version banner, no error message.
 
+# Configure Maven
+
+An execution of mvn created a directory .m2 in your home directory.
+* Change into that `.m2` directory.
+
+Check if a file ...
+
 # Build
 
 * Open a console on your OS.
 * Create a working directory at a convenient position.
-* Switch into that dir.
+* Switch into that directory.
+
+## Getting the source code
 * Clone the scream git-repository. Enter:  
-  `git clone git@github.com:urschleim/scream.git`
+  `git clone git@github.com:urschleim/scream.git`  
+Expected is some progess information, no error message.  
+The clone-command created a directory `dev_smack`.
+
+
+* 
