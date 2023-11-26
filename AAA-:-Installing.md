@@ -19,12 +19,6 @@ A version banner, no error message.
 
 # Configure Maven
 
-An execution of mvn created a directory .m2 in your home directory.
-* Change into that `.m2` directory.
-* Search for a file 'settings.xml'
-
-This file is required to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT).
-
 ## Generate a personal access token (PAT)
 
 A PAT needs to be generated, the account name is also shown in this process.
@@ -44,12 +38,18 @@ A page shows, offering a combo box 'Create new token' in the top line.
 
 * In the following page the new token is shown.  **Note: The token is shown only one time!**. Copy the token.
 
+## Configure Maven settings
 
+An execution of `mvn` created a directory .m2 in your home directory.
+* Change into that `.m2` directory.
+* Search for a file 'settings.xml'
 
+This file allows to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT) that you found and created in the last chapter.
 
+A username looks like 'peteparker', a PAT looks like 'ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI'
 
+If this file does not exist create it with the following content and place the account name and PAT in this file:
 
-If this file does not exist create it with the following content:
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
                           https://maven.apache.org/xsd/settings-1.0.0.xsd">
@@ -61,8 +61,8 @@ If this file does not exist create it with the following content:
   <servers>
     <server>
       <id>github</id>
-      <username>michab66</username>
-      <password>PAT_ezEOszGMWscJhIhYGP98xEX5yoq7uP2YMMq8</password>
+      <username>peteparker</username>
+      <password>ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI</password>
     </server>
   </servers>
 
