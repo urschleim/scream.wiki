@@ -23,6 +23,9 @@ An execution of mvn created a directory .m2 in your home directory.
 * Change into that `.m2` directory.
 * Search for a file 'settings.xml'
 
+This file is required to configure the download permissions for scream.  These consist of your GitHub account name and a GitHub xxx
+
+
 If this file does not exist create it with the following content:
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
