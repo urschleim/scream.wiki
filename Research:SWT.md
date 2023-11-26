@@ -6,7 +6,16 @@ Reasons are many features that the classes from Eclipse deliver already, like:
 * Ready made forms for expressions like `let` et al.
 * Text editors.
 
-Complexity threshold is high.
+Complexity threshold is high, information seems good on a first glance, but is outdated and has dead ends.
+
+# Strategy
+
+Levelled approach.
+
+## Level 1 -- Hello scream
+
+* Based on swt, create a simple stand-alone application that offers only a single window that represents a (REPL-) console.  That is, it is possinle to enter Scheme-expressions that are executed and whose results are printed in the console.  The coupling beteen the console and the scream kernel is based on the interface offered by 
+
 
 
 
