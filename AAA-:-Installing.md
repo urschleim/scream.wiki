@@ -26,7 +26,7 @@ A version banner, no error message.
 A PAT needs to be generated, the account name is also shown in this process.
 
 The PAT can be generated in the following steps:
-* On the main GitHub page, select your avatar (the icon representing yout identity) at top right of the page.
+* On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
 * Select 'Settings' (near the bottom of the long list).  This opens your personal account page that also shows your account name in the headline.
 * Select 'Developer Settings' (again near the bottom).
 * In the next page select 'Personal access tokens' -> 'Tokens (classic)'  
@@ -38,7 +38,7 @@ A page shows, offering a combo box 'Create new token' in the top line.
   * Select the scope **read:packages**.
   * Finally press the 'Generate token' button at the bottom of the page.
 
-* In the following page the new token is shown.  **Note: The token is shown only one time!**. Copy the token.
+* In the following page the new token is shown.  **Note: The token is shown only one time!** Copy the token.
 
 ## Configure Maven settings
 
@@ -48,7 +48,7 @@ An execution of `mvn` created a directory .m2 in your home directory.
 
 This file allows to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT) that you found and created in the last chapter.
 
-A username looks like 'peteparker', a PAT looks like 'ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI'
+A username looks like `peteparker`, a PAT looks like `ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI`.
 
 If the file `.m2/settings.xml` does already exist add or extend the `servers`element and replace the username and password with the acount name and PAT from the above:
 
