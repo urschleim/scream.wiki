@@ -23,7 +23,15 @@ An execution of mvn created a directory .m2 in your home directory.
 * Change into that `.m2` directory.
 * Search for a file 'settings.xml'
 
-This file is required to configure the download permissions for scream.  These consist of your GitHub account name and a GitHub xxx
+This file is required to configure the download permissions for scream.  These consist of your GitHub account name and a GitHub personal access token (PAT).
+
+The account name should be no problem.
+
+The PAT can be generated with the following steps:
+* On the main GitHub page, select your avatar (the icon representing yout identity) at top right of the page.
+* Select 'Settings' (near the bottom of the long list).  This opens your personal account page (that also shows your user identity in the headline.
+* Select 'Developer Settings' (again near the bottom).
+
 
 
 If this file does not exist create it with the following content:
