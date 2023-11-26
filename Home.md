@@ -6,7 +6,7 @@
 * Implemented in Java.
 * A test bed for various experiments and programming techniques.
 
-To get going [install *scream*](AAA : Installation).
+To get going [install *scream*](/urschleim/scream/wiki/AAA-:-Installing).
 
 # Resources
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
