@@ -1,9 +1,10 @@
 
 # What is *scream*?
 
-* A Scheme language interpreter.
+* A Scheme r7rs language interpreter.
 * Fully based on continuations.
 * Implemented in Java.
+* A test bed for various experiments and programming techniques.
 
 # Resources
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
