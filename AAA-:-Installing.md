@@ -109,9 +109,9 @@ The clone-command created a directory `scream`.
 Enjoy loads of progress messages.  Expect no error messages.
 
 ## Execute it
+* Stay in the `scream` directory.
 
 ### Using Maven (recommended)
-* Stay in the `scream` directory.
 * Execute the command
 `mvn exec:exec`
 * The scream UI should come up.
