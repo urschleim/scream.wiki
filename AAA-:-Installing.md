@@ -110,9 +110,14 @@ Enjoy loads of progress messages.  Expect no error messages.
 
 ## Execute it
 
+### Using Maven (recommended)
 * Stay in the `scream` directory.
+* Execute the command
+`mvn exec:exec`
+* The scream UI should come up.
+
+### Using the java executable
 * The generated Java-classes are located in the directory `target`,  with a name like `scream-7.<version>.jar`. 
 * Execute the following command using the scream-7.* name from above:
   `java -jar target/scream-7...jar`  
-
-The scream UI should come up.
+* The scream UI should come up.
