@@ -20,13 +20,14 @@ A window that allows to edit source code and to pass elements of the source code
 Console windows should be avail for the stdin/out/err streams.  All should be connected to the interpreter engine.  The consoles should support vt100 so to support more elaborate output scenarios like implementation of an editor.
 * It should be clarified which UI-toolkit to be used for the UI.
 
-# Multiple values
+# Scheme language: Continuations and Multiple Values
 
-Continuations are now part of the Scream implementation.  The missing pieces are the remaining steps to support multiple return values.
+## Multiple Values
 
-Currently this is not fully understood.  Below is a collection of resources:
+The basic concept is similar to the 'multiple return values'-features of other languages like golang.
 
-* Are not first class.
+Returning multiple values is done by the `values` procedure.  This needs to be executed in a context that installed a continuation able to accept multiple values.  The canonical procedure that install this continuation is `call-with-values`.
+
 * https://legacy.cs.indiana.edu/~dyb/pubs/mrvs.pdf
 * https://idiomdrottning.org/multiple-values
 * https://man.scheme.org/values.3scheme
