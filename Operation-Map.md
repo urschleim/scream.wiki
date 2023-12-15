@@ -40,7 +40,24 @@ Flush an output port.
 ## s
 ## t
 ## u
+
 ## v
+### values
+| Spec | r7rs 6.10 p53 |
+| ------------- | ------------- |
+```
+(values obj ...)
+```
+Delivers all its arguments to its continuation.
+
+#### Notes
+None.
+
+#### Example
+```
+To be done.
+```
+
 ## w
 ### write-bytevector
 | Spec | r7rs 6.13.3 p59 |
