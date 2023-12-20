@@ -3,7 +3,7 @@
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
 
-* [vt100](https://github.com/agilhard-oss/agilhard-vt100-terminal-emulation-swing)
+* [vt100](https://github.com/grahamedgecombe/jterminal)
 
 # 3rd Party thoughts
 
