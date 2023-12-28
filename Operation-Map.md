@@ -38,6 +38,15 @@ Flush an output port.
 ## q
 ## r
 ## s
+
+### set!
+| Spec | r7rs 4.1.6 p14 |
+| ------------- | ------------- |
+| Implementation: | SyntaxAssign.java |
+```
+(set! symbol value)
+```
+
 ## t
 ## u
 
