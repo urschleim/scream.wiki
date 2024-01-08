@@ -1,4 +1,5 @@
 # Resources
+* [Test: r5 pitfalls](https://sisc-scheme.org/r5rs_pitfall.php)
 * [Test: Convex hull](https://rosettacode.org/wiki/Convex_hull#Scheme)
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
