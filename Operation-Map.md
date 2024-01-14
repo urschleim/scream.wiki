@@ -37,14 +37,16 @@ donaldduck
 donaldduck
     ⇒ 'unca
 (let ((message "number plate: "))
+  ; Creates a binding in the current environment opened by let.
   (define donaldduck 313)
   (display message)
-  (display " ")
   (display donaldduck)
   (newline)
   donaldduck)
     ⇒ stdout: "number plate: 313"
     ⇒ 313
+; let terminated, we're back in the interaction environment.
+; In this context the value did not change.
 donaldduck
     ⇒ unca
 ```
