@@ -37,6 +37,30 @@ Flush an output port.
 ## p
 ## q
 ## r
+### raise
+| Spec | r7rs 6.11 p54 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/java/de/michab/scream/pops/R7RsExceptions_6_11.java` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_11_Exceptions_Test.java` |
+```
+(raise obj) procedure
+```
+Raises an exception by invoking the current exception handler installed by `(with-exception-handler jandler thunk)`.
+
+Fully implemented.
+### raise-continuable
+| Spec | r7rs 6.11 p54 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/java/de/michab/scream/pops/R7RsExceptions_6_11.java` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_11_Exceptions_Test.java` |
+```
+(raise obj) procedure
+```
+Raises a continuable exception by invoking the current exception handler installed by `(with-exception-handler jandler thunk)`.
+The result of the invoked thunk will be returned by the call of `(raise-continuable obj)`.
+
+Fully implemented.
+
 ## s
 
 ### set!
