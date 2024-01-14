@@ -73,6 +73,22 @@ Fully implemented.
 Binds an existing symbol to a new value.
 #### Notes
 The symbol has to exist, if it does not exist this is an error.
+#### Example
+```
+donaldduck
+    ⇒ Error: donaldduck not defined
+(set! donaldduck 313)
+    ⇒ Error donaldduck not defined
+(define donaldduck 'unca)
+    ⇒ () No error
+donaldduck
+    ⇒ unca
+(set! donaldduck 313)
+    ⇒ () No error
+donaldduck
+    ⇒ 313
+```
+
 
 
 ## t
