@@ -66,11 +66,12 @@ Write obj to the passed port.  If no port is passed then writes to `(current-out
 Fully implemented.
 
 #### Note
-`(display ...)` is intended for producing human-readable (vs. machine-readable ) output.
+* `(display ...)` is intended for producing human-readable (vs. machine-readable ) output.
+* No newline is added, to add it use `(newline)`.
 
 #### Example
 ```
-(didplay "Donald Duck")
+(display "Donald Duck")
     ⇒ stdout: Donald Duck ; No double quotes for humans.
     ⇒ () No error
 ```
