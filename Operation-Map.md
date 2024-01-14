@@ -159,6 +159,37 @@ To be done.
 Adds an exception handler that handles calls of `(raise obj)`in the thunk.
 
 Fully implemented.
+
+
+
+### write
+| Spec | r7rs 6.13.3 Output p58 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/i-ports-output.s` et al. |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_13_3_Output_Test.java` |
+```
+(write obj) ; procedure
+(write obj port) ; procedure
+```
+Write obj to the passed port.  If no port is passed then writes to `(current-output-port)`.
+
+Fully implemented.
+
+#### Note
+`(write ...)` is intended for producing machine-readable (vs. human-readable ) output.  The operation does not flush the written data.
+
+#### Example
+```
+(write "Donald Duck")
+    ⇒ stdout: No output since data is buffered.
+    ⇒ () No error
+(flush-output-port)
+    ⇒ stdout: "Donald Duck" ; Including the double quotes, remember *data* is written.
+    ⇒ () No error
+```
+
+
+
 ### write-bytevector
 | Spec | r7rs 6.13.3 p59 |
 | ------------- | ------------- |
