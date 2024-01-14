@@ -70,7 +70,11 @@ Fully implemented.
 ```
 (set! symbol value)
 ```
-Binds an existing symbol to a new value.  Note that the symbol has to exist, if it does not exist this is an error.
+Binds an existing symbol to a new value.
+#### Notes
+The symbol has to exist, if it does not exist this is an error.
+
+
 ## t
 ## u
 
