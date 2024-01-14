@@ -68,6 +68,17 @@ To be done.
 ```
 
 ## w
+### with-exception-handler
+| Spec | r7rs 6.11 p54 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/java/de/michab/scream/pops/R7RsExceptions_6_11.java` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_11_Exceptions_Test.java` |
+```
+(with-exception-handler handler thunk) procedure
+```
+Adds an exception handler that handles calls of `(raise obj)`in the thunk.
+
+Fully implemented.
 ### write-bytevector
 | Spec | r7rs 6.13.3 p59 |
 | ------------- | ------------- |
