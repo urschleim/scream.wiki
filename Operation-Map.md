@@ -51,6 +51,32 @@ donaldduck
     ⇒ unca
 ```
 
+
+### display
+| Spec | r7rs 6.13.3 Output p59 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/i-ports-output.s` et al. |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_13_3_Output_Test.java` |
+```
+(display obj) ; procedure
+(display obj port) ; procedure
+```
+Write obj to the passed port.  If no port is passed then writes to `(current-output-port)`.
+
+Fully implemented.
+
+#### Note
+`(display ...)` is intended for producing human-readable (vs. machine-readable ) output.
+
+#### Example
+```
+(didplay "Donald Duck")
+    ⇒ stdout: Donald Duck ; No double quotes for humans.
+    ⇒ () No error
+```
+
+
+
 ## e
 ## f
 ### flush-output-port
