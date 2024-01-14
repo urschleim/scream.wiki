@@ -21,7 +21,7 @@
 | ------------- | ------------- |
 | Implementation: | pops/SyntaxDefine.java |
 ```
-(define variable expression)
+(define variable expression) ; syntax
 ```
 Binds the value of expression to a new variable in the current environment.  If the variable is already bound, then it is rebound to the new value.
 
