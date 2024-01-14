@@ -10,9 +10,6 @@ A description of the aspects of the language as implemented by Chez Scheme.  Thi
 * [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/)
 * [The Scheme Programming Language, 4th edition](https://www.scheme.com/tspl4/)
 
-
-
-
 # Miscellaneous
-* [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/)
-* [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme)
+* [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/) | Describes the Java scripting interfaces that are implemented by *scream*.
+* [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme) | Source code of an ancient, commercial Scheme language interpreter.
