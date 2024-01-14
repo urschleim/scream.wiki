@@ -7,8 +7,8 @@ Describes the basic implementation features.
 # Books
 A description of the aspects of the language as implemented by Chez Scheme.  This information is used a source of information in border cases and as an additional source of test cases.
 
-* [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/)
-* [The Scheme Programming Language, 4th edition](https://www.scheme.com/tspl4/)
+* [The Scheme Programming Language, 4th edition](https://www.scheme.com/tspl4/) | The current and relevant version.
+* [The Scheme Programming Language, 3rd edition](https://www.scheme.com/tspl3/) | The previous version.
 
 # Miscellaneous
 * [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/) | Describes the Java scripting interfaces that are implemented by *scream*.
