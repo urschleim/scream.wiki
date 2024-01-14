@@ -15,6 +15,40 @@
 ## b
 ## c
 ## d
+
+### define
+| Spec | r7rs 5.3 Variable definitions p25 |
+| ------------- | ------------- |
+| Implementation: | pops/SyntaxDefine.java |
+```
+(define variable expression)
+```
+Binds the value of expression to a new variable in the current environment.  If the variable is already bound, then it is rebound to the new value.
+
+#### Notes
+Note that the variable is bound in the *current* environment.  If a variable is bound for example in a `(let ...)`body, then it is visible inside the body but is *not* longer visible if the body terminates.  In other words, the variable is not bound automatically in the interaction environment.
+
+#### Example
+```
+donaldduck
+    ⇒ Error: donaldduck not defined
+(define donaldduck 'unca)
+    ⇒ () No error
+donaldduck
+    ⇒ 'unca
+(let ((message "number plate: "))
+  (define donaldduck 313)
+  (display message)
+  (display " ")
+  (display donaldduck)
+  (newline)
+  donaldduck)
+    ⇒ stdout: "number plate: 313"
+    ⇒ 313
+donaldduck
+    ⇒ unca
+```
+
 ## e
 ## f
 ### flush-output-port
