@@ -14,4 +14,4 @@ A type that is different from all existing types.  Commonly an operation *(\<dis
 
 #### Immutable
 
-Certain objects like *lists* and *vectors* are can be modified.  Using the *quote-syntax* these can be created in an *immutable* form.  This means that a mutation attempt results in an error message.  Described in r7rs chapter *3.4 Storage model*.
+Certain objects like *lists* and *vectors* can be modified.  Using the *quote-syntax* these can be created in an *immutable* form.  This means that a mutation attempt results in an error message.  Described in r7rs chapter *3.4 Storage model*.
