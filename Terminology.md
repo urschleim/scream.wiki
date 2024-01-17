@@ -1,6 +1,18 @@
 #### Closure
 
 A good definition can be found [here...](https://www.cs.utexas.edu/ftp/garbage/cs345/schintro-v13/schintro_122.html#SEC150)
+```
+; Create a lambda keeping a in its closure.
+(define (make-adder a)
+  (lambda (b) (+ a b)))
+  ⇒ () ; unspecified
+; Create an operation using make-adder with a=5 in its closure.
+(define plus-five (make-adder 5))
+  ⇒ () ; unspecified
+; Usage example.
+(plus-five 3)
+  ⇒ 8 ; 
+```
 
 #### Continuation
 
