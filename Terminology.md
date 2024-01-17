@@ -10,7 +10,7 @@ One starting point of *urschleim/scream* was to research options and possibiliti
 
 #### Disjoint type
 
-A type that is different from all existing types.  Normaly an operation *(\<disjoint-type>? object)* is offered.
+A type that is different from all existing types.  Commonly an operation *(\<disjoint-type>? object)* is offered.
 
 #### Immutable
 
