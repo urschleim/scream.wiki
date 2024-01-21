@@ -185,7 +185,11 @@ To be done.
 Applies *proc* element-wise to slices of the passed vectors and returns a vector of the results.
 
 Fully implemented.
-
+#### Example
+```
+(vector-map + '#(1 2 3) '#(4 5 6 7))
+    ⇒ #(5 7 9)
+```
 ## w
 ### with-exception-handler
 | Spec | r7rs 6.11 p54 |
