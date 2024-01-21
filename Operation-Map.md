@@ -76,8 +76,6 @@ Fully implemented.
     ⇒ () No error
 ```
 
-
-
 ## e
 ## f
 ### flush-output-port
@@ -172,7 +170,26 @@ donaldduck
     ⇒ 313
 ```
 
+### string-map
+| Spec | r7rs 6.10 Control features p51 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_Control_features.s` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_10_Control_features_Test.java` |
+```
+(string-map proc string₁ string₂ ...) ; procedure
+```
+Applies *proc* element-wise to slices of the passed string and returns a string of the results characters.
+`proc`needs to be a procedure of the form `(proc char ...) ⇒ char`, where the number of characters passed
+has to correspond to the numbers of strings passed to `string-map`.
 
+#### Note
+Fully implemented.
+
+#### Example
+```
+(string-map char-upcase "donald")
+    ⇒ "DONALD"
+```
 
 ## t
 ## u
