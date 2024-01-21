@@ -174,6 +174,18 @@ None.
 To be done.
 ```
 
+### vector-map
+| Spec | r7rs 6.10 Control features p51 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_control_features.s` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_10_Control_features_Test.java` |
+```
+(vector-map proc vector₁ vector₂ ...) ; procedure
+```
+Applies *proc* element-wise to slices of the passed vectors and returns a vector of the results.
+
+Fully implemented.
+
 ## w
 ### with-exception-handler
 | Spec | r7rs 6.11 p54 |
