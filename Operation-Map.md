@@ -95,6 +95,26 @@ Flush an output port.
 ## k
 ## l
 ## m
+
+### map
+| Spec | r7rs 6.10 Control features p51 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_Control_features.s` |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_10_Control_features_Test.java` |
+```
+(map proc list₁ list₂ ...) ; procedure
+```
+Applies *proc* element-wise to slices of the passed lists and returns a list of the results.
+
+#### Note
+Fully implemented.
+
+#### Example
+```
+(map + '(1 2 3) '(4 5 6 7))
+    ⇒ (5 7 9)
+```
+
 ## n
 ## o
 ## p
