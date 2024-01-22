@@ -16,7 +16,7 @@
 ## c
 ## d
 
-### define
+### `define`
 | Spec | r7rs 5.3 Variable definitions p25 |
 | ------------- | ------------- |
 | Implementation: | pops/SyntaxDefine.java |
