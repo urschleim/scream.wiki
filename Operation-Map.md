@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 
 ## a
-### apply
+### `apply`
 | Spec | r7rs 6.10 p50 |
 | ------------- | ------------- |
 | Implementation: | procedure.s |
@@ -51,8 +51,7 @@ donaldduck
     ⇒ unca
 ```
 
-
-### display
+### `display`
 | Spec | r7rs 6.13.3 Output p59 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/i-ports-output.s` et al. |
@@ -78,7 +77,7 @@ Fully implemented.
 
 ## e
 ## f
-### flush-output-port
+### `flush-output-port`
 | Spec | r7rs 6.13.3 p59 |
 | ------------- | ------------- |
 ```
@@ -94,7 +93,7 @@ Flush an output port.
 ## l
 ## m
 
-### map
+### `map`
 | Spec | r7rs 6.10 Control features p51 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_Control_features.s` |
@@ -118,7 +117,7 @@ Fully implemented.
 ## p
 ## q
 ## r
-### raise
+### `raise`
 | Spec | r7rs 6.11 p54 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/java/de/michab/scream/pops/R7RsExceptions_6_11.java` |
@@ -144,7 +143,7 @@ Fully implemented.
 
 ## s
 
-### set!
+### `set!`
 | Spec | r7rs 4.1.6 p14 |
 | ------------- | ------------- |
 | Implementation: | SyntaxAssign.java |
@@ -170,7 +169,7 @@ donaldduck
     ⇒ 313
 ```
 
-### string-map
+### `string-map`
 | Spec | r7rs 6.10 Control features p51 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_Control_features.s` |
@@ -195,7 +194,7 @@ Fully implemented.
 ## u
 
 ## v
-### values
+### `values`
 | Spec | r7rs 6.10 p53 |
 | ------------- | ------------- |
 ```
@@ -211,7 +210,7 @@ None.
 To be done.
 ```
 
-### vector-map
+### `vector-map`
 | Spec | r7rs 6.10 Control features p51 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_10_control_features.s` |
@@ -228,7 +227,7 @@ Fully implemented.
     ⇒ #(5 7 9)
 ```
 ## w
-### with-exception-handler
+### `with-exception-handler`
 | Spec | r7rs 6.11 p54 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/java/de/michab/scream/pops/R7RsExceptions_6_11.java` |
@@ -240,9 +239,7 @@ Adds an exception handler that handles calls of `(raise obj)`in the thunk.
 
 Fully implemented.
 
-
-
-### write
+### `write`
 | Spec | r7rs 6.13.3 Output p58 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/i-ports-output.s` et al. |
@@ -268,9 +265,7 @@ Fully implemented.
     ⇒ () No error
 ```
 
-
-
-### write-bytevector
+### `write-bytevector`
 | Spec | r7rs 6.13.3 p59 |
 | ------------- | ------------- |
 ```
