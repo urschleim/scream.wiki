@@ -9,4 +9,4 @@ Exactness is supported in the following form:
 
 ## Future
 * Integers may by supported in the form of arbitrary length integers in the future.
-* Exact real numbers may be supported in the future.  Chez Scheme represents those as rational numbers, so if we follow that approach support of real numbers is a precondition for exact real numbers. 
+* Exact real numbers may be supported in the future.  Chez Scheme represents those as rational numbers, so if we follow that approach support of real numbers is a precondition for exact real numbers. See #83.
