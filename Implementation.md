@@ -4,5 +4,8 @@
 
 Exactness is supported in the following form:
 
-* Rational numbers are by default inexact.
+* Real numbers are by default inexact.  Exact real numbers are not supported currently.
 * Integer numbers are by default exact.
+
+## Future
+* Exact real numbers may be supported in the future.  Chez Scheme represents those as rational numbers, so if we follow that approach support of real numbers is a precondition for exact real numbers. 
