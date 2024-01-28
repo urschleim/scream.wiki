@@ -4,8 +4,8 @@
 
 Exactness is supported in the following form:
 
-* Real numbers are by default inexact.  Exact real numbers are not supported currently.
-* Integer numbers are by default exact.
+* Inexact numbers are represented as real (floating point) numbers.
+* Exact numbers are represented as integer numbers.
 
 ## Future
 * Integers may by supported in the form of arbitrary length integers in the future. [See ...](https://github.com/urschleim/scream/issues/71)
