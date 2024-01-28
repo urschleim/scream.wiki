@@ -1,3 +1,11 @@
+# Object system
+```
+(make-object jname)
+(object obj)
+
+```
+
+
 # Numbers
 
 *scream* offers two number types:  Real numbers implemented based on a Java-double and integers based on Java-longs.
