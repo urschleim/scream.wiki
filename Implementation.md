@@ -1,4 +1,15 @@
 # Object system
+
+*scream* offers a narrow but powerful interface to the Java object system.
+
+The syntax `(make-object ...` is used in various forms to create a Java-object.
+
+* `(make-object symbolic-java-class-name)` -- Creates an object representing a class instance of symbolic-java-class-name.
+* `(make-object (symbolic-java-class-name))` -- Calls the default (parameterless) constructor to create an object of the passed symbolic-java-class-name.
+* `(make-object (symbolic-java-class-name ctor-arg1 ...))` -- Calls the constructor of the passed symbolic-java-class-name that matches the passed parameter types.
+
+
+
 ```
 (make-object jname)
 (object obj)
