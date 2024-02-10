@@ -13,15 +13,11 @@ All operations return a value of type *object*.  The `(object? obj)` can be used
 ```
 (define obj
   (make-object (java.class.Name ...)))
-
-
-
-```
-(make-object jname)
-(object obj)
-
 ```
 
+Then the following operations are possible:
+
+* `(obj symbolic-property-name)` -- returns the value of the instance-variable *symbolic-property-name*.
 
 # Numbers
 
