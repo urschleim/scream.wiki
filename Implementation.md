@@ -8,7 +8,12 @@ The syntax `(make-object ...` is used in various forms to create a Java-object.
 * `(make-object (symbolic-java-class-name))` -- Calls the default (parameterless) constructor to create an object of the passed symbolic-java-class-name.
 * `(make-object (symbolic-java-class-name ctor-arg1 ...))` -- Calls the constructor of the passed symbolic-java-class-name that matches the passed parameter types.
 
-All operations return a value of type *object*.  The `(object? obj)` can be used to check if a certain value represents an object.
+All operations return a value of type *object*.  The `(object? obj)` can be used to check if a certain value represents an object.  Object-typed values are functions and can be used to interact with the Java-object. Assume for the following that a Java-object has been  successfully created by the following code:
+
+```
+(define obj
+  (make-object (java.class.Name ...)))
+
 
 
 ```
