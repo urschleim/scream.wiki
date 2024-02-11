@@ -15,7 +15,7 @@ All operations return a value of type *object*.  The `(object? obj)` can be used
   (make-object (java.class.Name ...)))
 ```
 
-Then the following operations are possible:
+After that, the following operations are possible:
 
 * `(obj symbolic-property-name)` -- returns the value of the member-variable *symbolic-property-name*.
 * `(obj symbolic-property-name new-value)` -- sets the value of the member-variable *symbolic-property-name* to *new-value*.
