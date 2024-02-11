@@ -22,6 +22,9 @@ After that, the following operations are possible:
 * `(obj (operation-name arg₁ ...)` -- calls the operation *obj.operation-name* with the passed argument list.
 
 ## Type mappings
+| Scheme | Java |
+| ------------- | ------------- |
+| symbol | java.lang.String |
 
 # Numbers
 
