@@ -23,9 +23,22 @@ After that, the following operations are possible:
 * `(obj (operation-name arg₁ ...)` -- calls the operation *obj.operation-name* with the passed argument list.
 
 ## Type mappings
-| Scheme | Java |
-| ------------- | ------------- |
-| symbol | java.lang.String |
+From Scheme to Java
+| Epected Java type | Required Scheme type |
+| - | - | - |
+| any | Scheme value `()` | An empty list matches all object types. |
+| boolean | boolean |  |
+| byte | integer | |
+| short | integer | |
+| int | integer | |
+| long | integer | |
+| float | real | |
+| double | real | |
+| char | character | |
+| java.lang.String | string |
+| fcos.FirstClassObject | no conversion required | This is used if Java-operations are called that know *sream*'s internal type system. |
+| array[] | vector | |
+
 
 # Numbers
 
