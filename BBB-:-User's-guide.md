@@ -1,5 +1,6 @@
 # Object system
 
+## Operations
 *scream* offers a narrow but powerful interface to the Java object system.
 
 The syntax `(make-object ...` is used in various forms to create a Java-object.
