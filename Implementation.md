@@ -21,6 +21,8 @@ After that, the following operations are possible:
 * `(obj symbolic-property-name new-value)` -- sets the value of the member-variable *symbolic-property-name* to *new-value*.
 * `(obj (operation-name arg₁ ...)` -- calls the operation *obj.operation-name* with the passed argument list.
 
+## Type mappings
+
 # Numbers
 
 *scream* offers two number types:  Real numbers implemented based on a Java-double and integers based on Java-longs.
