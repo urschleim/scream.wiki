@@ -23,7 +23,7 @@ After that, the following operations are possible:
 * `(obj (operation-name arg₁ ...)` -- calls the operation *obj.operation-name* with the passed argument list.
 
 ## Type mappings
-From Scheme to Java
+From Scheme to Java (mapping is implemented in `SchemeObject#convertScreamToJava`).
 | Epected Java type | Required Scheme type | Remark |
 | - | - | - |
 | any | Scheme value `()` | An empty list matches all object types. |
