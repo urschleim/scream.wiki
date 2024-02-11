@@ -6,7 +6,7 @@ The syntax `(make-object ...` is used in various forms to create a Java-object.
 
 * `(make-object symbolic-java-class-name)` -- Creates an object representing a class instance of symbolic-java-class-name.
 * `(make-object (symbolic-java-class-name))` -- Calls the default (parameterless) constructor to create an object of the passed symbolic-java-class-name.
-* `(make-object (symbolic-java-class-name ctor-arg1 ...))` -- Calls the constructor of the passed symbolic-java-class-name that matches the passed parameter types.
+* `(make-object (symbolic-java-class-name ctor-arg₁ ...))` -- Calls the constructor of the passed symbolic-java-class-name that matches the passed parameter types.
 
 All operations return a value of type *object*.  The `(object? obj)` can be used to check if a certain value represents an object.  Object-typed values are functions and can be used to interact with the Java-object. Assume for the following that a Java-object has been  successfully created by the following code:
 
@@ -17,7 +17,9 @@ All operations return a value of type *object*.  The `(object? obj)` can be used
 
 Then the following operations are possible:
 
-* `(obj symbolic-property-name)` -- returns the value of the instance-variable *symbolic-property-name*.
+* `(obj symbolic-property-name)` -- returns the value of the member-variable *symbolic-property-name*.
+* `(obj symbolic-property-name new-value)` -- sets the value of the member-variable *symbolic-property-name* to *new-value*.
+* `(obj (operation-name arg₁ ...)` -- calls the operation *obj.operation-name* with the passed argument list.
 
 # Numbers
 
