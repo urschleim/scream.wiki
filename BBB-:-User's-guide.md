@@ -24,7 +24,7 @@ After that, the following operations are possible:
 
 ## Type mappings
 From Scheme to Java
-| Epected Java type | Required Scheme type |
+| Epected Java type | Required Scheme type | Remark |
 | - | - | - |
 | any | Scheme value `()` | An empty list matches all object types. |
 | boolean | boolean |  |
