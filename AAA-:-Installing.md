@@ -97,7 +97,7 @@ If this file does not exist, create it with the following content and place the 
 
 ## Getting the source code
 * Clone the scream git-repository. Enter:  
-  `git clone git@github.com:urschleim/scream.git`. Note that the git URL may be sightly different depending on your the configuration of git.  If the command fails try `git clone https://github.com/urschleim/scream.git`.  
+  `git clone git@github.com:urschleim/scream.git`. Note that the git URL may be sightly different depending on your configuration of git.  If the command fails try `git clone https://github.com/urschleim/scream.git`.  
 Expected is some progess information, no error message.  
 The clone-command created a directory `scream`.
 
