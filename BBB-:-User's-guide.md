@@ -30,9 +30,9 @@ From Scheme to Java (mapping is implemented in `SchemeObject#convertScreamToJava
 | - | - | - |
 | any | Scheme value `()` | An empty list matches all object types. |
 | boolean | boolean |  |
-| byte | integer | |
-| short | integer | |
-| int | integer | |
+| byte | integer [-128..127] |  |
+| short | integer [-32768..32767] | |
+| int | integer [-2147483648 ..2147483647]| |
 | long | integer | |
 | float | real | |
 | double | real | |
