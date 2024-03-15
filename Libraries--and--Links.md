@@ -13,3 +13,4 @@ A description of the aspects of the language as implemented by Chez Scheme.  Thi
 # Miscellaneous
 * [Java Scripting Programmer's Guide](https://docs.oracle.com/javase/7/docs/technotes/guides/scripting/programmer_guide/) | Describes the Java scripting interfaces that are implemented by *scream*.
 * [Texas Instruments PC Scheme 3](https://github.com/classic-sources/ti_pc_scheme) | Source code of an ancient, commercial Scheme language interpreter.
+* [Zeitgeist, an OO DB for Common Lisp](https://link.springer.com/chapter/10.1007/3-540-50345-5_2)
