@@ -42,3 +42,8 @@ Returning multiple values is done by the `values` procedure.  This needs to be e
 # Continuations
 
 * [Oberlin College](https://www.cs.oberlin.edu/~bob/cs275/Class%20Notes/May/May%205/call-with-current-continuation.pdf) | [local](https://github.com/urschleim/scream/blob/b17/internal/call-with-current-continuation.pdf) - Good examples
+
+# Apple Dylan classic
+
+* https://www.drdobbs.com/tools/the-dylan-programming-language/184409404?queryText=dylan
+
