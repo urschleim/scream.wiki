@@ -47,4 +47,4 @@ Returning multiple values is done by the `values` procedure.  This needs to be e
 
 * Dr Dobbs 1992 : David Betz : https://www.drdobbs.com/architecture-and-design/a-taste-of-dylan/184408854?queryText=dylan
 * Dr Dobbs 1994 : https://www.drdobbs.com/tools/the-dylan-programming-language/184409404?queryText=dylan
-
+* Dylan Reference Manual : Infix : https://jim.studt.net/dirm/interim-contents.html
