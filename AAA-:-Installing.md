@@ -46,7 +46,7 @@ An execution of `mvn` created a directory .m2 in your home directory.
 * Change into that `.m2` directory.
 * Search for a file 'settings.xml', note that it is possible that it does not exist.
 
-This file allows to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT) that you found and created in the last chapter.
+This file allows to configure the download permissions for scream's dependencies.  These consist of your GitHub account name and a GitHub personal access token (PAT) that you created in the last chapter.
 
 A username looks like `peteparker`, a PAT looks like `ghp_5yp313IJjYB5AqLinvaLidhveYCyeYg313yoI`.
 
