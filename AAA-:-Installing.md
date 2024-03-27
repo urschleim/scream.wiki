@@ -30,7 +30,7 @@ The PAT can be generated in the following steps:
 * Select 'Settings' (near the bottom of the long list).  This opens your personal account page that also shows your account name in the headline.
 * Select 'Developer Settings' (again near the bottom).
 * In the next page select 'Personal access tokens' -> 'Tokens (classic)'  
-A page shows, offering a combo box 'Create new token' in the top line.
+A page shows, offering a combo box 'Generate new token' in the top line.
 
 * In the combo box select 'Generate new token (classic)'.
 * In the following page
