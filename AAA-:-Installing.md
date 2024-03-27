@@ -105,7 +105,7 @@ The clone-command created a directory `scream`.
 
 * Change in the console into the `scream` directory.
 * Execute the command  
-`mvn install`  
+`mvn install -DskipTests`  
 Enjoy loads of progress messages.  Expect no error messages.
 
 ## Execute it
