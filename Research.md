@@ -4,10 +4,6 @@
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
 
-# 3rd Party thoughts
-
-* JLine 3.22.0 : Useful in REPL?
-
 # User interface
 
 Goal is to offer a simple-to-use UI. Elements are:
@@ -20,6 +16,7 @@ Console windows should be avail for the stdin/out/err streams.  All should be co
 * [vt100](https://github.com/grahamedgecombe/jterminal)
 * [State of the Terminal](https://gpanders.com/blog/state-of-the-terminal/)
 * It should be clarified which UI-toolkit to be used for the UI.
+* [JLine 3.22.0](https://github.com/jline/jline3)
 
 # Scheme language: Continuations and Multiple Values
 
