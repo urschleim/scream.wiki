@@ -4,8 +4,6 @@
 * [MIT Scheme reference](https://www.gnu.org/software/mit-scheme/documentation/stable/mit-scheme-ref.pdf)
 * [Online Scheme](https://inst.eecs.berkeley.edu/~cs61a/fa14/assets/interpreter/scheme.html)
 
-* [vt100](https://github.com/grahamedgecombe/jterminal)
-
 # 3rd Party thoughts
 
 * JLine 3.22.0 : Useful in REPL?
@@ -19,7 +17,8 @@ A window that allows to edit source code and to pass elements of the source code
 
 ## Console windows
 Console windows should be avail for the stdin/out/err streams.  All should be connected to the interpreter engine.  The consoles should support vt100 so to support more elaborate output scenarios like implementation of an editor.
-* [State of the Termnal](https://gpanders.com/blog/state-of-the-terminal/)
+* [vt100](https://github.com/grahamedgecombe/jterminal)
+* [State of the Terminal](https://gpanders.com/blog/state-of-the-terminal/)
 * It should be clarified which UI-toolkit to be used for the UI.
 
 # Scheme language: Continuations and Multiple Values
