@@ -19,6 +19,7 @@ A window that allows to edit source code and to pass elements of the source code
 
 ## Console windows
 Console windows should be avail for the stdin/out/err streams.  All should be connected to the interpreter engine.  The consoles should support vt100 so to support more elaborate output scenarios like implementation of an editor.
+* [State of the Termnal](https://gpanders.com/blog/state-of-the-terminal/)
 * It should be clarified which UI-toolkit to be used for the UI.
 
 # Scheme language: Continuations and Multiple Values
