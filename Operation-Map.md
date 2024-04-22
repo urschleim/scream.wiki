@@ -91,6 +91,61 @@ The *message* argument must be a string.  If this string contains a colon ':' th
 (error "null-list?: argument out of domain" 1)
   ⇒ stderr:  ERROR : null-list? : argument out of domain 1
 ```
+A list of error codes exist that can be used as the message text.
+| Code | Description |
+| - | - |
+       | INTERNAL_ERROR,                   | |
+       | NOT_IMPLEMENTED,                  | |
+       | SYMBOL_NOT_DEFINED,               | |
+       | SYMBOL_NOT_ASSIGNABLE,            | |
+       | TOO_MANY_SUBEXPRESSIONS,          | |
+       | SYNTAX_ERROR,                     | |
+       | DEFINE_ERROR,                     | |
+       | EXPECTED_PROPER_LIST,             | |
+       | INDEX_OUT_OF_BOUNDS,              | |
+       | CALLED_NON_PROCEDURAL,            | |
+       | INVALID_ASSOC_LIST,               | |
+       | CAR_FAILED,                       | |
+       | TYPE_ERROR,                       | |
+       | NOT_ENOUGH_ARGUMENTS,             | |
+       | TOO_MANY_ARGUMENTS,               | |
+       | WRONG_NUMBER_OF_ARGUMENTS,        | |
+       | REQUIRES_EQUIVALENT_CONS_LEN,     | |
+       | BAD_BINDING,                      | |
+       | BAD_CLAUSE,                       | |
+       | DIVISION_BY_ZERO,                 | |
+       | PORT_CLOSED,                      | |
+       | EXPECTED_INPUT_PORT,              | |
+       | EXPECTED_OUTPUT_PORT,             | |
+       | IO_ERROR,                         | |
+       | DUPLICATE_FORMAL,                 | |
+       | INVALID_FORMALS,                  | |
+       | CLASS_NOT_FOUND,                  | |
+       | FIELD_NOT_FOUND,                  | |
+       | METHOD_NOT_FOUND,                 | |
+       | ILLEGAL_ACCESS,                   | |
+       | INVOCATION_EXCEPTION,             | |
+       | CANNOT_ACCESS_INSTANCE,           | |
+       | CREATION_FAILED,                  | |
+       | ILLEGAL_ARGUMENT,                 | |
+       | SCAN_UNBALANCED_QUOTE,            | |
+       | SCAN_UNEXPECTED_CHAR,             | |
+       | ERROR,                            | |
+       | PARSE_EXPECTED,                   | |
+       | PARSE_UNEXPECTED_EOF,             | |
+       | PARSE_UNEXPECTED,                 | |
+       | INTERRUPTED,                      | |
+       | CANNOT_MODIFY_CONSTANT,           | |
+       | NO_PROXY,                         | |
+       | PROXY_CANNOT_INSTANTIATE,         | |
+       | _UNUSED_,                         | |
+       | ONLY_IN_QUASIQUOTE_CONTEXT,       | |
+       | RADIX_NOT_SUPPORTED,              | |
+       | DUPLICATE_ELEMENT,                | |
+       | EXPECTED_BINARY_PORT,             | |
+       | EXPECTED_TEXTUAL_PORT,            | |
+       | SCAN_UNBALANCED_COMMENT,          | |
+       | RANGE_EXCEEDED | |
 
 ## f
 ### `flush-output-port`
