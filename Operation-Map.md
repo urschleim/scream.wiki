@@ -76,6 +76,22 @@ Fully implemented.
 ```
 
 ## e
+### `error`
+| Spec | r7rs 6.11 Exceptions p54 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/java/de/michab/scream/pops/Exceptions_6_11.java` |
+| Tests: | `/scream/src/test/java/de/michab/scream/RaiseTest.java, RuntimeXTest.java` |
+| | language/R7rs_6_11_Exceptions_Test.java` |
+```
+(error message obj) ; procedure
+```
+The *message* argument must be a string.  If this string contains a colon ':' then it is split, both sides are trimmed  and the left side of the colon is interpreted as the name of the operation that called `(error ...).  The remaining right part is then the message.
+
+```
+(error "null-list?: argument out of domain" 1)
+  ⇒ stderr:  ERROR : null-list? : argument out of domain 1
+```
+
 ## f
 ### `flush-output-port`
 | Spec | r7rs 6.13.3 p59 |
