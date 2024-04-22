@@ -94,7 +94,7 @@ The *message* argument must be a string.  If this string contains a colon ':' th
 A list of error codes exist that can be used as the message text.
 | Code | Description |
 | - | - |
-| INTERNAL_ERROR,                   | |
+| INTERNAL_ERROR,                   | An internal error occurred. |
 | NOT_IMPLEMENTED,                  | |
 | SYMBOL_NOT_DEFINED,               | |
 | SYMBOL_NOT_ASSIGNABLE,            | |
