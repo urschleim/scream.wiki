@@ -162,6 +162,29 @@ Flush an output port.
 ## k
 ## l
 
+### `list-copy`
+| Spec | r7rs 6.4 Pairs and lists p43 |
+| ------------- | ------------- |
+| Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_4_Pairs_and_lists.s` et al. |
+| Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_4_PairsLists_Test.java` |
+```
+(list-set! list k obj) ; procedure
+```
+Store *obj* in the *k*th element of *list*.
+
+Fully implemented.
+
+#### Note
+* The passed list must be a list in the sense of `list?`.
+
+#### Example
+```
+(let ((ls (list 'one 'two 'five!)))
+  (list-set! ls 2 'three)
+  ls)
+    ⇒ (one two three)
+```
+
 ### `list-set!`
 | Spec | r7rs 6.4 Pairs and lists p43 |
 | ------------- | ------------- |
