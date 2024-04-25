@@ -163,7 +163,7 @@ Flush an output port.
 ## l
 
 ### `list-copy`
-| Spec | r7rs 6.4 Pairs and lists p43 |
+| Spec | r7rs 6.4 Pairs and lists p34 |
 | ------------- | ------------- |
 | Implementation: | `/scream/src/main/resources/de/michab/scream/extensions/6_4_Pairs_and_lists.s` et al. |
 | Tests: | `/scream/src/test/java/de/michab/scream/language/R7rs_6_4_PairsLists_Test.java` |
