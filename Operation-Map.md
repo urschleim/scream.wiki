@@ -7,7 +7,7 @@
 ### `apply`
 | Spec | r7rs 6.10 p50 |
 | ------------- | ------------- |
-| Implementation: | procedure.s |
+| Implementation: | scream.pops.PrimitiveProcedures |
 ```
 (apply proc args1 ... args)
 ```
