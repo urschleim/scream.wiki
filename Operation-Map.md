@@ -23,6 +23,15 @@
 ```
 Binary port predicate.  
 
+### `boolean?`
+| Spec | r7rs 6.3 p40 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(boolean? obj)
+```
+
+Boolean type predicate.  
 
 ## c
 ## d
