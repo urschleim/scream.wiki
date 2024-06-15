@@ -42,6 +42,35 @@ Boolean type predicate.
 Bytevector type predicate.  
 
 ## c
+
+### `car`
+| Spec | r7rs 6.4 p41 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(car pair)
+```
+Returns the contents of the `car` field of pair.  
+
+```
+(car '(1 . 2))
+  ⇒ 1
+```
+
+### `cdr`
+| Spec | r7rs 6.9 p49 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(cdr pair)
+```
+Returns the contents of the `car` field of pair.  
+
+```
+(cdr '(1 . 2))
+  ⇒ (2)
+```
+
 ## d
 
 ### `define`
