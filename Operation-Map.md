@@ -15,7 +15,7 @@
 ## b
 
 ### `binary-port?`
-| Spec | r7rs 6.10 p56 |
+| Spec | r7rs 6.13.1 p56 |
 | ------------- | ------------- |
 | Implementation: | 6-13-ports.s |
 ```
