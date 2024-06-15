@@ -30,8 +30,16 @@ Binary port predicate.
 ```
 (boolean? obj)
 ```
-
 Boolean type predicate.  
+
+### `bytevector?`
+| Spec | r7rs 6.9 p49 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(bytevector? obj)
+```
+Bytevector type predicate.  
 
 ## c
 ## d
