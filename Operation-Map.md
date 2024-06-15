@@ -71,6 +71,15 @@ Returns the contents of the `cdr` field of pair.
   ⇒ (2)
 ```
 
+### `char?`
+| Spec | r7rs 6.6 p44 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(char? obj)
+```
+Character type predicate.  
+
 ## d
 
 ### `define`
@@ -289,6 +298,16 @@ Fully implemented.
 ## n
 ## o
 ## p
+
+### `pair?`
+| Spec | r7rs 6.4 p41 |
+| ------------- | ------------- |
+| Implementation: | scream.pops.PrimitiveProcedures |
+```
+(pair? obj)
+```
+Pair type predicate.  
+
 ## q
 ## r
 ### `raise`
