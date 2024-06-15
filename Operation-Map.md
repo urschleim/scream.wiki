@@ -68,7 +68,7 @@ Returns the contents of the `cdr` field of pair.
 
 ```
 (cdr '(1 . 2))
-  ⇒ (2)
+  ⇒ 2
 ```
 
 ### `char?`
