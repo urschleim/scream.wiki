@@ -212,6 +212,30 @@ A list of error codes exist that can be used as the message text.
 | SCAN_UNBALANCED_COMMENT,          | |
 | RANGE_EXCEEDED | |
 
+### `eq?`
+| Spec | r7rs 6.1 p30 |
+| ------------- | ------------- |
+```
+(eqv? obj1 obj2)
+```
+Equivalence predicate, checks identity.
+
+### `eqv?`
+| Spec | r7rs 6.1 p31 |
+| ------------- | ------------- |
+```
+(eqv? obj1 obj2)
+```
+Equivalence predicate, checks plain equivalence.
+
+### `equal?`
+| Spec | r7rs 6.1 p32 |
+| ------------- | ------------- |
+```
+(equal? obj1 obj2)
+```
+Equivalence predicate, checks equivalence also for lists and vectors.
+
 ## f
 ### `flush-output-port`
 | Spec | r7rs 6.13.3 p59 |
@@ -221,6 +245,7 @@ A list of error codes exist that can be used as the message text.
 (flush-output-port port)
 ```
 Flush an output port.
+
 ## g
 ## h
 ## i
