@@ -64,7 +64,7 @@ Returns the contents of the `car` field of pair.
 ```
 (cdr pair)
 ```
-Returns the contents of the `car` field of pair.  
+Returns the contents of the `cdr` field of pair.  
 
 ```
 (cdr '(1 . 2))
