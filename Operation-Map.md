@@ -13,6 +13,17 @@
 ```
 
 ## b
+
+### `binary-port?`
+| Spec | r7rs 6.10 p56 |
+| ------------- | ------------- |
+| Implementation: | 6-13-ports.s |
+```
+(binary-port? obj)
+```
+Binary port predicate.  
+
+
 ## c
 ## d
 
