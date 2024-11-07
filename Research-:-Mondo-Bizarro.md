@@ -19,3 +19,27 @@ The code below is a complex example of continuation usage, *scream* is currently
 * `Erkläre mir die Eigenschaften einer Scheme continuation.`
 * `Wird auch das Environment zurückgesetzt?`
 
+# Bizarre steps
+
+```
+2 :
+assign k = c2 | e{}  CENV = empty
+                     CENV = c2{}
+
+3 :
+print "1"
+
+4 :
+exec k( c4{ k=c2{} } )
+
+2 : 
+assign k = c4{ k=c2{} }  CENV = k = c4{ k=c2{} }
+
+3 :
+print "1"
+
+4 :
+
+
+
+```
