@@ -39,7 +39,7 @@ assign k = c4{ k=c2{} }  CENV = k = c4{ k=c2{} }
 print "1"
 
 4 :
-
+exec k(  )
 
 
 ```
