@@ -1,3 +1,5 @@
+# Mondo Bizarro
+
 The code below is a complex example of continuation usage, *scream* is currently not able to execute it successfully.  See [#202](https://github.com/urschleim/scream/issues/202)
 
 ```
@@ -11,3 +13,9 @@ The code below is a complex example of continuation usage, *scream* is currently
 
 => 11213 (Chez)
 ```
+
+# Prompts
+
+* `Erkläre mir die Eigenschaften einer Scheme continuation.`
+* `Wird auch das Environment zurückgesetzt?`
+
