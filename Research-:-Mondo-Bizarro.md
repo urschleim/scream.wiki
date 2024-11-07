@@ -1,3 +1,7 @@
+The code below is a complex example of continuation usage.
+
+*scream* is currently not able to execute it successfully.  See 
+
 ```
 (define (mondo-bizarro)
   (let ((k (call-with-current-continuation (lambda (c) c))))
