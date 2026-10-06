@@ -24,17 +24,19 @@ Whoever holds `k` decides where execution jumps next.
 
 ## Step-by-step trace
 
-| Step | Line | `k` | Action | Output |
-|------|------|-----|--------|--------|
-| 1    |      | K   | `(display 1)` | `1` |
-| 2    | | K | first `call/cc` captures **C1**, calls `(K C1)` → restart `let` with `k = C1` | |
-| 3    | | C1 | `(display 1)` | `1` |
-| 4    | | C1 | first `call/cc` captures **C2**, calls `(C1 C2)` → resume after first `call/cc`, `k = K` | |
-| 5 || K | `(display 2)` | `2` |
-| 6 || K | second `call/cc` captures **C3**, calls `(K C3)` → restart `let` with `k = C3` | |
-| 7 || C3 | `(display 1)` | `1` |
-| 8 || C3 | first `call/cc` captures **C4**, calls `(C3 C4)` → resume after second `call/cc`, `k = K` | |
-| 9 || K | `(display 3)` | `3` |
+| Step | Line | `k` | Action | Output | Description |
+|------|------|-----|--------|--------|------------|
+| 1    | 1    |     | `(define ...)` | `1` | |
+| 1    |      | K   | `(display 1)` | `1` ||
+| 1    |      | K   | `(display 1)` | `1` ||
+| 2    | | K | first `call/cc` captures **C1**, calls `(K C1)` → restart `let` with `k = C1` | | |
+| 3    | | C1 | `(display 1)` | `1` | |
+| 4    | | C1 | first `call/cc` captures **C2**, calls `(C1 C2)` → resume after first `call/cc`, `k = K` | | |
+| 5 || K | `(display 2)` | `2` | |
+| 6 || K | second `call/cc` captures **C3**, calls `(K C3)` → restart `let` with `k = C3` | | |
+| 7 || C3 | `(display 1)` | `1` ||
+| 8 || C3 | first `call/cc` captures **C4**, calls `(C3 C4)` → resume after second `call/cc`, `k = K` | | |
+| 9 || K | `(display 3)` | `3` ||
 
 
 | Step | `k` | Action | Output |
