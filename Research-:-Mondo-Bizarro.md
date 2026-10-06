@@ -3,13 +3,15 @@
 ## The code
 
 ```scheme
-(define (mondo-bizarro)
-  (let ((k (call/cc (lambda (c) c))))
-    (display 1)
-    (call/cc (lambda (c) (k c)))
-    (display 2)
-    (call/cc (lambda (c) (k c)))
-    (display 3)))
+1 :  (define (mondo-bizarro)
+2 :   (let ((k (call/cc (lambda (c) c))))
+3 :     (display 1)
+4 :     (call/cc (lambda (c) (k c)))
+5 :     (display 2)
+6 :     (call/cc (lambda (c) (k c)))
+7 :     (display 3)))
+8 :
+9 : (mondo-bizarro)
 ```
 
 ## Key mechanism
