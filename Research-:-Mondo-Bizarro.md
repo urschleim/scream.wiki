@@ -26,8 +26,8 @@ Whoever holds `k` decides where execution jumps next.
 
 | Step | Line | `k` | Action | Output | Description |
 |------|------|-----|--------|--------|------------|
-| 1    | 1    |     | `(define ...)` | `1` | |
-| 1    |      | K   | `(display 1)` | `1` ||
+| 1    | 1    |     | `(define ...)` |  | Defines mondo-bizarro |
+| 1    | 9     | K   | `(mondo-bizarro)` |  | Executes mondo-bizarro |
 | 1    |      | K   | `(display 1)` | `1` ||
 | 2    | | K | first `call/cc` captures **C1**, calls `(K C1)` → restart `let` with `k = C1` | | |
 | 3    | | C1 | `(display 1)` | `1` | |
