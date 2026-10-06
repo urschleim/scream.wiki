@@ -3,7 +3,7 @@
 ## The code
 
 ```scheme
-1 :  (define (mondo-bizarro)
+1 : (define (mondo-bizarro)
 2 :   (let ((k (call/cc (lambda (c) c))))
 3 :     (display 1)
 4 :     (call/cc (lambda (c) (k c)))
