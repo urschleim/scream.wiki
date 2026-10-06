@@ -28,9 +28,9 @@ Whoever holds `k` decides where execution jumps next.
 |------|------|-----|--------|--------|------------|
 | 1    | 1    |     | `(define ...)` |  | Defines mondo-bizarro |
 | 1    | 9    | K   | `(mondo-bizarro)` |  | Executes mondo-bizarro |
-| 1    | l    | K   | `(let ...)` |  | Create and call cont->2 : k = cont->2 |
-| 1    | 2    | K   | `(display 1)` | `1` | |
-| 2    | | K | first `call/cc` captures **C1**, calls `(K C1)` → restart `let` with `k = C1` | | |
+| 1    | 2    | K   | `(let ...)` |  | Create and call cont->2 : k = cont->2 |
+| 1    | 3    | K   | `(display 1)` | `1` | |
+| 2    | 4 | K | first `call/cc` captures **C1**, calls `(K C1)` → restart `let` with `k = C1` | | |
 | 3    | | C1 | `(display 1)` | `1` | |
 | 4    | | C1 | first `call/cc` captures **C2**, calls `(C1 C2)` → resume after first `call/cc`, `k = K` | | |
 | 5 || K | `(display 2)` | `2` | |
