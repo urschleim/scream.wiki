@@ -17,4 +17,24 @@ The necessary assumption is that the read port does properly raise errors which 
     )
   )
 ```
+For a caller that means that the `(save-read)` now *returns* the error and this can be checked by
+calling code like:
+
+```scheme
+(let ((sexpr (safe-read)))
+      (cond
+        ((eof-object? sexpr)
+          (display "End of file.")(newline)
+        )
+
+        ((error-object? sexpr)
+          (display "Error: ")(display sexpr)(newline)
+        )
+
+        (else
+          (display "Read expression: ")(display sexpr)(newline)
+        )
+      )
+    )
+```
 
