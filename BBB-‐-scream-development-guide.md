@@ -17,23 +17,23 @@ operations `display` and `write`.
 
 | Operation | Purpose | Used by |
 |-----------|---------|---------|
-| `toString()` | Base representation, also used for debugging and in error messages. | Java code, `forRead()` and `forDisplay()` defaults |
+| `toString()` | Base representation, also used for debugging and in error messages. | Java code, `forWrite()` and `forDisplay()` defaults |
 | `forDisplay()` | Human-readable representation. | `(display ...)` |
-| `forRead()` | Machine-readable representation, that can be parsed again by `read` and results in an equal object. | `(write ...)` |
+| `forWrite()` | Machine-readable representation, that can be parsed again by `read` and results in an equal object. | `(write ...)` |
 
-Both `forRead()` and `forDisplay()` map to `toString()` by default.  A type
+Both `forWrite()` and `forDisplay()` map to `toString()` by default.  A type
 overrides them if the human-readable and the machine-readable representations
 differ.
 
 `toString()` is *not* the display representation.  `display` and `write` never
-call it directly, they use `forDisplay()` and `forRead()`.  Types like
+call it directly, they use `forDisplay()` and `forWrite()`.  Types like
 `SchemeCharacter` have a `toString()` that is only useful for debugging, so
 containers must not use it for the elements.
 
 The static operations `FirstClassObject.forDisplay( fco )` and
 `FirstClassObject.forWrite( fco )` have to be used from the outside.  They
 handle the empty list, which is represented by the Java value `Cons.NIL` and
-not by an fco instance.
+not by an fco instance, and otherwise call the operations above.
 
 ## Examples
 
@@ -49,10 +49,10 @@ not by an fco instance.
 
 ## Types with their own representations
 
-| Type | `toString()` | `forDisplay()` | `forRead()` |
-|------|--------------|----------------|-------------|
-| `SchemeString` | Same as `forRead()` | The unescaped value | The escaped literal in double quotes |
-| `SchemeCharacter` | A debug form like `char:'a'` | The character | The character literal, `#\a` |
+| Type | `toString()` | `forDisplay()` | `forWrite()` |
+|------|--------------|----------------|--------------|
+| `SchemeString` | Same as `forWrite()` | The unescaped value | The escaped literal in double quotes |
+| `SchemeCharacter` | A debug form like `char:'a'` | The character | The character literal, `#\a`, or `#\space` etc. for the characters that have an r7rs name |
 | `Symbol` | The name | The name (default) | The name, or the name in vertical lines if it is not a plain identifier |
 | `Cons` | List with elements as by `toString()` | List with elements as by `display` | List with elements as by `write` |
 | `Vector` | Vector with elements as by `toString()` | Vector with elements as by `display` | Vector with elements as by `write` |
@@ -101,18 +101,18 @@ responsible for datum labels in circular lists.  `ConsToString` receives the
 operation to use for the elements, so the same code generates the `write`, the
 `display` and the debug representation.
 
-The empty list is handled by the container.  Note that
-`FirstClassObject.forWrite( Cons.NIL )` returns `'()`, which is not what is
-wanted inside a list.
+The empty list, the Java value `Cons.NIL`, is not an fco instance and is handled
+by the container.  Both `FirstClassObject.forWrite( Cons.NIL )` and
+`FirstClassObject.forDisplay( Cons.NIL )` return `()`.
 
 ## Implementing a new type
 
 * Override `toString()` for a useful debug representation.
 * If the type has a representation that differs for `display` and `write`,
-  override `forDisplay()` and `forRead()`.  The `forRead()` result should be
+  override `forDisplay()` and `forWrite()`.  The `forWrite()` result should be
   readable by the scanner and parser.
 * If the type is a container, create its representation from the elements'
-  `forDisplay()` and `forRead()` representations, and not from their
+  `forDisplay()` and `forWrite()` representations, and not from their
   `toString()` representations.
-* Do not call `forRead()` or `forDisplay()` on an element directly if it can be
+* Do not call `forWrite()` or `forDisplay()` on an element directly if it can be
   the empty list.  Use the static operations on `FirstClassObject`.
