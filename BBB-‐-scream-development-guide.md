@@ -1,5 +1,3 @@
-# scream-dev-guide
-
 # General
 
 ## Code style
