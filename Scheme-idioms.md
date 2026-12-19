@@ -12,7 +12,7 @@ The necessary assumption is that the read port does properly raise errors which 
 ```scheme
   (define (safe-read)
     (guard (err
-           (#e err))
+           (#t err))
      (read inport)
     )
   )
