@@ -1,5 +1,3 @@
-# Known issues
-
 This page lists known limitations of the implementation that are understood
 but not yet fixed.
 
