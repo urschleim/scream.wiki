@@ -6,6 +6,6 @@
 * Implemented in Java.
 * A test bed for various experiments and programming techniques.
 
-To get going [install *scream*](/urschleim/scream/wiki/AAA-:-Installing).
+To get going [install *scream*](/urschleim/scream/wiki/AAA-%E2%80%90-Installing).
 
 
